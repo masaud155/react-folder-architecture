@@ -2,8 +2,6 @@
 
 A modern scalable React + TypeScript starter template using feature-based architecture and clean project organization.
 
-A modern scalable React + TypeScript starter template using feature-based architecture and clean project organization.
-
 Suggested topics: `react`, `typescript`, `vite`, `react-architecture`, `folder-structure`, `frontend`, `scalable-architecture`, `feature-based-architecture`, `react-template`, `starter-template`, `clean-architecture`, `frontend-architecture`
 
 ## Project Overview
