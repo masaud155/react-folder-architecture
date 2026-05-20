@@ -1,0 +1,22 @@
+.input-field {
+  display: grid;
+  gap: 6px;
+  color: #39475f;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.input {
+  min-height: 40px;
+  width: 100%;
+  border: 1px solid #c7d2e5;
+  border-radius: 8px;
+  padding: 0 12px;
+  color: #172033;
+  background: #ffffff;
+}
+
+.input:focus {
+  border-color: #2457d6;
+  outline: 3px solid rgb(36 87 214 / 18%);
+}
